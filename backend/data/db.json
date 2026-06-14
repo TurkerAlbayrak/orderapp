@@ -1,0 +1,280 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "email": "admin@restaurant.com",
+      "password": "$2a$10$a8fvDAbMQEPGSNQyQaRjuu58xJ1gLc.T3nkphdhN2bUAQIxW3IUIG",
+      "name": "Admin User",
+      "role": "admin",
+      "branchId": "b1"
+    },
+    {
+      "id": "u2",
+      "email": "manager@restaurant.com",
+      "password": "$2a$10$a8fvDAbMQEPGSNQyQaRjuu58xJ1gLc.T3nkphdhN2bUAQIxW3IUIG",
+      "name": "Branch Manager",
+      "role": "manager",
+      "branchId": "b1"
+    },
+    {
+      "id": "u3",
+      "email": "waiter@restaurant.com",
+      "password": "$2a$10$a8fvDAbMQEPGSNQyQaRjuu58xJ1gLc.T3nkphdhN2bUAQIxW3IUIG",
+      "name": "Ali Garson",
+      "role": "waiter",
+      "branchId": "b1"
+    },
+    {
+      "id": "u4",
+      "email": "kitchen@restaurant.com",
+      "password": "$2a$10$a8fvDAbMQEPGSNQyQaRjuu58xJ1gLc.T3nkphdhN2bUAQIxW3IUIG",
+      "name": "Mutfak Personeli",
+      "role": "kitchen",
+      "branchId": "b1"
+    }
+  ],
+  "branches": [
+    {
+      "id": "b1",
+      "name": "Ana Şube",
+      "address": "İstanbul, Türkiye"
+    }
+  ],
+  "tables": [
+    {
+      "id": "t1",
+      "number": 1,
+      "capacity": 2,
+      "status": "empty",
+      "branchId": "b1",
+      "mergedWith": null,
+      "qrCode": "table-t1"
+    },
+    {
+      "id": "t2",
+      "number": 2,
+      "capacity": 4,
+      "status": "empty",
+      "branchId": "b1",
+      "mergedWith": null,
+      "qrCode": "table-t2"
+    },
+    {
+      "id": "t3",
+      "number": 3,
+      "capacity": 4,
+      "status": "empty",
+      "branchId": "b1",
+      "mergedWith": null,
+      "qrCode": "table-t3"
+    },
+    {
+      "id": "t4",
+      "number": 4,
+      "capacity": 6,
+      "status": "empty",
+      "branchId": "b1",
+      "mergedWith": null,
+      "qrCode": "table-t4"
+    },
+    {
+      "id": "t5",
+      "number": 5,
+      "capacity": 2,
+      "status": "empty",
+      "branchId": "b1",
+      "mergedWith": null,
+      "qrCode": "table-t5"
+    }
+  ],
+  "categories": [
+    {
+      "id": "c1",
+      "name": {
+        "tr": "İçecekler",
+        "en": "Beverages"
+      },
+      "branchId": "b1",
+      "sortOrder": 1
+    },
+    {
+      "id": "c2",
+      "name": {
+        "tr": "Yemekler",
+        "en": "Main Dishes"
+      },
+      "branchId": "b1",
+      "sortOrder": 2
+    },
+    {
+      "id": "c3",
+      "name": {
+        "tr": "Tatlılar",
+        "en": "Desserts"
+      },
+      "branchId": "b1",
+      "sortOrder": 3
+    }
+  ],
+  "menuItems": [
+    {
+      "id": "m1",
+      "categoryId": "c1",
+      "name": {
+        "tr": "Ayran",
+        "en": "Ayran"
+      },
+      "description": {
+        "tr": "Ev yapımı ayran",
+        "en": "Homemade ayran"
+      },
+      "price": 35,
+      "image": null,
+      "prepTime": 2,
+      "inStock": true,
+      "discount": 0,
+      "isBestSeller": true,
+      "branchId": "b1"
+    },
+    {
+      "id": "m2",
+      "categoryId": "c1",
+      "name": {
+        "tr": "Kola",
+        "en": "Cola"
+      },
+      "description": {
+        "tr": "330ml",
+        "en": "330ml"
+      },
+      "price": 45,
+      "image": null,
+      "prepTime": 1,
+      "inStock": true,
+      "discount": 0,
+      "isBestSeller": false,
+      "branchId": "b1"
+    },
+    {
+      "id": "m3",
+      "categoryId": "c2",
+      "name": {
+        "tr": "Adana Kebap",
+        "en": "Adana Kebab"
+      },
+      "description": {
+        "tr": "Acılı kıyma kebap, pilav ve salata ile",
+        "en": "Spicy minced kebab with rice and salad"
+      },
+      "price": 280,
+      "image": null,
+      "prepTime": 20,
+      "inStock": true,
+      "discount": 10,
+      "isBestSeller": true,
+      "branchId": "b1"
+    },
+    {
+      "id": "m4",
+      "categoryId": "c2",
+      "name": {
+        "tr": "Lahmacun",
+        "en": "Lahmacun"
+      },
+      "description": {
+        "tr": "İnce hamur üzerine kıymalı harç",
+        "en": "Thin dough with minced meat topping"
+      },
+      "price": 90,
+      "image": null,
+      "prepTime": 12,
+      "inStock": true,
+      "discount": 0,
+      "isBestSeller": false,
+      "branchId": "b1"
+    },
+    {
+      "id": "m5",
+      "categoryId": "c3",
+      "name": {
+        "tr": "Künefe",
+        "en": "Kunefe"
+      },
+      "description": {
+        "tr": "Antep fıstıklı künefe",
+        "en": "Pistachio kunefe"
+      },
+      "price": 150,
+      "image": null,
+      "prepTime": 15,
+      "inStock": true,
+      "discount": 0,
+      "isBestSeller": true,
+      "branchId": "b1"
+    }
+  ],
+  "orders": [
+    {
+      "id": "cc7485f0-5755-4d9d-bbda-3bfb440bec9f",
+      "tableId": "t1",
+      "tableNumber": 1,
+      "items": [
+        {
+          "menuItemId": "m1",
+          "name": {
+            "tr": "Ayran",
+            "en": "Ayran"
+          },
+          "price": 35,
+          "quantity": 1,
+          "discount": 0,
+          "prepTime": 2
+        },
+        {
+          "menuItemId": "m3",
+          "name": {
+            "tr": "Adana Kebap",
+            "en": "Adana Kebab"
+          },
+          "price": 280,
+          "quantity": 2,
+          "discount": 10,
+          "prepTime": 20
+        },
+        {
+          "menuItemId": "m5",
+          "name": {
+            "tr": "Künefe",
+            "en": "Kunefe"
+          },
+          "price": 150,
+          "quantity": 2,
+          "discount": 0,
+          "prepTime": 15
+        },
+        {
+          "menuItemId": "m2",
+          "name": {
+            "tr": "Kola",
+            "en": "Cola"
+          },
+          "price": 45,
+          "quantity": 1,
+          "discount": 0,
+          "prepTime": 1
+        }
+      ],
+      "notes": "Az p8smjs sogan",
+      "splitGroup": null,
+      "priority": "normal",
+      "status": "delivered",
+      "total": 884,
+      "branchId": "b1",
+      "waiterId": "u3",
+      "waiterName": "Ali Garson",
+      "createdAt": "2026-06-14T08:30:27.503Z",
+      "updatedAt": "2026-06-14T08:31:24.716Z"
+    }
+  ],
+  "favorites": []
+}

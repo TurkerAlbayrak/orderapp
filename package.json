@@ -1,0 +1,14 @@
+{
+  "name": "orderapp",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install --prefix backend && npm install --prefix web && npm install --prefix mobile",
+    "seed": "node backend/src/seed.js",
+    "dev:backend": "npm run dev --prefix backend",
+    "dev:web": "npm run dev --prefix web",
+    "dev:mobile": "npm start --prefix mobile",
+    "dev:mobile:lan": "npm start --prefix mobile",
+    "start:backend": "npm start --prefix backend"
+  }
+}

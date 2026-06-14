@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "OrderApp",
+    "slug": "orderapp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "backgroundColor": "#ea580c"
+    },
+    "scheme": "orderapp",
+    "updates": {
+      "enabled": false
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-asset",
+      "expo-font"
+    ]
+  }
+}
